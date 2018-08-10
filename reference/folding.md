@@ -1,7 +1,3 @@
----
-title: Folding
----
-
 Folding
 =======
 

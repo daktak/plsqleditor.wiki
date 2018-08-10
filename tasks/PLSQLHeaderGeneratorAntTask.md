@@ -1,9 +1,4 @@
----
-title: PLSQLEditor Generate Header Task
----
-
-[PlSQLGenHeader]{#PlSQLGenHeader}
----------------------------------
+# PlSQLGenHeader
 
 ### Description
 

@@ -1,7 +1,3 @@
----
-title: 'PL Doc\''ing'
----
-
 PL Doc
 ======
 

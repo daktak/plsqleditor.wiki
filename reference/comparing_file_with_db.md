@@ -1,7 +1,3 @@
----
-title: Comparing with the DB
----
-
 Comparing files with the db
 ===========================
 

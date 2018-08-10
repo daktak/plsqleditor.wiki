@@ -1,7 +1,3 @@
----
-title: Creating a new file
----
-
 Creating a new file
 ===================
 
@@ -23,7 +19,7 @@ There are a few quirks you need to satisfy for your file to be properly
 parsed, and the new file wizard ensures you satisfy them.
 
 If you have any issues, a copy of a valid [package body
-file](../concepts/doc/tmp_fake.pkb) can be used as a demo (if you don\'t
+file](concepts/doc/tmp_fake.pkb) can be used as a demo (if you don\'t
 want to use the new file wizard.
 
 The new file wizard is located under File - New - Other - PLSQL Editor

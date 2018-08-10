@@ -1,7 +1,3 @@
----
-title: 'PL/SQL Basics'
----
-
 PL/SQL Basics
 =============
 

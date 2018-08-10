@@ -1,7 +1,3 @@
----
-title: Sub Topic
----
-
 Schema Structure
 ================
 

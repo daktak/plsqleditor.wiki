@@ -1,7 +1,3 @@
----
-title: Outline Manipuation
----
-
 Outline Manipuation
 ===================
 

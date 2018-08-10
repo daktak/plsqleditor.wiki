@@ -1,7 +1,3 @@
----
-title: Generating Headers
----
-
 Generating Headers
 ==================
 

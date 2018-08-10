@@ -1,7 +1,3 @@
----
-title: SQL Plus Client
----
-
 SQL Plus
 ========
 
