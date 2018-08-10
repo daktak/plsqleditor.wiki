@@ -6,7 +6,7 @@ PL Doc
 ======
 
 You can find PL Doc user guide at
-http://pldoc.sourceforge.net/maven-site/docs/Users\_Guide/content.html.
+http://pldoc.sourceforge.net/maven-site/docs/Users\_Guide/content.md.
 
 In order to get this to work with Toby\'s PL/SQL Editor you must ensure
 you have the pldoc.bat or pldoc.sh (for non windows) in the path you

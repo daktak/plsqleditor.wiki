@@ -17,19 +17,19 @@ structures:
 
 -   built in functions of plsql such as upper, lower, substr etc
 -   schemas that are identified by the [schema
-    mapping](../reference/schema_mapping.md)
+    mapping](reference/schema_mapping)
 -   schemas that are detected by the [connection to the
-    database](db_connectivity.md)
+    database](concepts/db_connectivity)
 -   packages that are detected by the [schema
-    mapping](../reference/schema_mapping.md)
+    mapping](reference/schema_mapping)
 -   packages that are detected by the [connection to the
-    database](db_connectivity.md)
+    database](concepts/db_connectivity)
 -   procedures and functions that are detected in files identified in
-    the [schema mapping](../reference/schema_mapping.md)
+    the [schema mapping](reference/schema_mapping)
 -   procedures and functions that are detected by the [connection to the
-    database](db_connectivity.md)
+    database](concepts/db_connectivity)
 -   tables and columns that are detected by the [connection to the
-    database](db_connectivity.md)
+    database](concepts/db_connectivity)
 -   constants, local variables, procedure names (for end proc\_name) etc
     that are in the local file being edited
 

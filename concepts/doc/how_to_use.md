@@ -72,7 +72,7 @@ How to Use Toby\'s PL/SQL Editor.
         same too. By setting the password for a schema, you allow
         yourself to upload code for that schema.\
         If this description is too brief, try a [visually guided
-        walkthrough](../dbcon/database_connectivity.html). **HOWEVER,
+        walkthrough](../dbcon/database_connectivity). **HOWEVER,
         NEW FEATURE!** As of 0.4.0 you can right click in the editor of
         the open file you wish to set to a new schema and select the
         \<Change Schema for Package\> item from the popup menu. This

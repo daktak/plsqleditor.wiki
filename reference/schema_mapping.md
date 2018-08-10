@@ -6,7 +6,7 @@ Schema Mapping
 ==============
 
 Schema Mapping takes place in the Project Properties, as seen in this
-[guide](../concepts/dbcon/database_connectivity.html). There, you
+[guide](../concepts/dbcon/database_connectivity). There, you
 specify a:\
 
 1.  schema name
@@ -25,7 +25,7 @@ following mechanisms:
 -   Switching to the details tab in the editor and pressing the \"Change
     Schema for Package\" button on that tab.
 -   In the top comment section (where the header details may be added as
-    described in the [howto guide](../concepts/doc/how_to_use.html) you
+    described in the [howto guide](../concepts/doc/how_to_use) you
     can add an @schema xxx tag, where xxx is the schema name
 -   Manipulating the schema mapping file, which is located at
     /.metadata/.plugins/plsqleditor/{project\_name}\_schemaMappingsFile.store

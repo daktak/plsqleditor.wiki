@@ -37,11 +37,11 @@ If you want, you can also use the Eclipse Update capability by setting
 the update site to point to http://plsqleditor.sourceforge.net/updates.
 
 []{#03}**User Guide**\
-Here is a basic [user guide](user_guide.html) (still being developed -
+Here is a basic [user guide](user_guide) (still being developed -
 last updated 21 February 2006).
 
 []{#04}**FAQ**\
-Here is a basic [faq](faq.html) (still being developed).
+Here is a basic [faq](faq) (still being developed).
 
 []{#05}**Features**\
 The following is a list of features that this product either supports or
