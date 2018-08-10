@@ -93,7 +93,7 @@ How to Use Toby\'s PL/SQL Editor.
     2.  **Loading a file to the database** The editor allows you to load
         the package body or header that is currently open to the
         database. In the main preferences page (seen
-        [here](images/main_preferences.png)) you can choose whether the
+        [here](concepts/doc/images/main_preferences.png)) you can choose whether the
         load to database action should ask you to save a dirty file
         before continuing. There are three options
 
@@ -297,23 +297,23 @@ you may have to remove that for the process to work.
 
     This list of filters is specified on the Database Connectivity Setup
     page of the Preferences. An image of the default configuration is
-    supplied [here](images/filter_properties.png).
+    supplied [here](concepts/doc/images/filter_properties.png).
 
     1.  **Viewing Grants** To View grants on a particular Package (only
         packages at the moment) you can right click on a package and
         select Show Grants from the drop down menu. An example of this
-        can be seen in the following [image](images/show_grants.png).
+        can be seen in the following [image](concepts/doc/images/show_grants.png).
 
     2.  **Loading Code into an editor from the database** To load code
         from the database (that was not originally in your editor) for a
         particular Package (only packages at the moment) you can right
         click on a package and select Open Package from the drop down
         menu. An example of this can be seen in the following
-        [image](images/open_package.png)
+        [image](concepts/doc/images/open_package.png)
 
     3.  **Navigating to a file** You can navigate to a file from the
         schema browser view. To do this you must right click on a
         function, procedure or field inside a package and choose the
         \"Go to File\" action from the drop down menu. An example of
         this can be seen in the following
-        [image](images/go_to_file.png).
+        [image](concepts/doc/images/go_to_file.png).
