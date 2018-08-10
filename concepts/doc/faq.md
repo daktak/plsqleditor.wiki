@@ -11,10 +11,8 @@ Happy hunting.
 **Questions**
 -------------
 
--   [What happens if the files I use don\'t have the schema name as
-    prefix?](#0.1)
--   [**What happens if the files I use don\'t have the schema name as
-    prefix?**](0.2%3EHow%20do%20I%20get%20the%20F3%20lookup%20functionality%20to%20work?%3C/a%3E%20%3C/li%3E%0A%3C/ul%3E%0A%3Cp/%3E%0A%3Ch2%3E%3Cb%3EAnswers%3C/b%3E%3C/h2%3E%0A%3Cul%3E%0A%20%20%20%20%3Cli%3E%3Ca%20name=)\
+-   **What happens if the files I use don\'t have the schema name as
+    prefix?**
     You can manually select a schema (by creating a new schema in the
     Schema Mapping Preferences Page).\
     In this new schema, you need to add all the directories (which are
@@ -31,7 +29,7 @@ Happy hunting.
     will be defaulted to the name it believes is correct) and the
     schema. This will update the schema mappings to allow code loading
     and schema DML to be executed.
--   [**How do I get the F3 lookup functionality to work?**]{#0.2}\
+-   **How do I get the F3 lookup functionality to work?**
     When your schema mappings are not instantiated (the first time you
     use the editor, or the first time you add new source to your editor
     via an external mechanism - cvs, copying etc) the F3 lookup will not
