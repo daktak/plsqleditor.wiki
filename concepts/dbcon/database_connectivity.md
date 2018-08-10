@@ -12,11 +12,11 @@ How to set up database connectivity using plsqleditor 0.3.15
 \
 
 1.  [First, let us assume you have a new project called DemoProject.\
-    It would look something like the following:]{lang="en-NZ"}
+    It would look something like the following:]
 
 \
 
-![](database_connectivity_html_3d66decc.png){width="549" height="327"}
+![](concepts/dbcon/database_connectivity_html_3d66decc.png)
 
 \
 
@@ -30,15 +30,15 @@ How to set up database connectivity using plsqleditor 0.3.15
     preferences, however, in this demo I will show you the project
     specific way of doing this.\
     So, first select the properties, as the diagram below
-    indicates]{lang="en-NZ"}
+    indicates]
 
-![](database_connectivity_html_41f306d9.png){width="553" height="352"}
+![](concepts/dbcon/database_connectivity_html_41f306d9.png)
 
 \
 
 3.  Next, select the Database Properties.
 
-![](database_connectivity_html_3c03580c.png){width="553" height="429"}
+![](concepts/dbcon/database_connectivity_html_3c03580c.png)
 
 You must choose to set Use Local DB Settings to checked to get this.
 
@@ -56,12 +56,12 @@ Ensure that your URL is correct.
 
 4.  Next, select the Schema Mapping
 
-![](database_connectivity_html_m4e66de3c.png){width="554" height="483"}
+![](concepts/dbcon/database_connectivity_html_m4e66de3c.png)
 
 [You can delete the unknown schema for your new file (the schema will by
 default be the name of the directory in which your file is located. If
 no smart name can be detected, "unknown" will be the selected
-name.]{lang="en-NZ"}
+name.]
 
 We will create a new schema, because the package name has not been named
 the default way.
@@ -74,20 +74,20 @@ will have to do it manually. This demo does it manually.
 \
 
 5.  [Now, add the schema by pressing the Add Schema Details
-    button:]{lang="en-NZ"}
+    button:]
 
-![](database_connectivity_html_m2dc6b98f.png){width="553" height="488"}
+![](concepts/dbcon/database_connectivity_html_m2dc6b98f.png)
 
 \
 
 This will cause the following dialog to pop up:
 
-![](database_connectivity_html_36fcb274.png){width="437" height="242"}
+![](concepts/dbcon/database_connectivity_html_36fcb274.png)
 
 \
 
 6.  [Now you must populate the schema details (as populated above).\
-    Important fields:]{lang="en-NZ"}
+    Important fields:]
 
     1.  The schema name MUST be a valid schema. For this demo, I have
         selected system, which is valid in every (or almost every?)
@@ -104,44 +104,37 @@ This will cause the following dialog to pop up:
 
 This will cause the schema mapping page to look like this:
 
-![](database_connectivity_html_195e8e11.png){width="553" height="482"}
+![](concepts/dbcon/database_connectivity_html_195e8e11.png)
 
 \
 
 7.  Now add the package by pressing the Add Package Button as below:
 
-![](database_connectivity_html_m6b63d32b.png){width="554" height="485"}
+![](concepts/dbcon/database_connectivity_html_m6b63d32b.png)
 
 \
 
 This will result in the following dialog box:
 
-![](database_connectivity_html_57635ee7.png){width="439" height="241"}
+![](concepts/dbcon/database_connectivity_html_57635ee7.png)
 
 \
 
 8.  [Now populate the package details (as populated above)\
-    Important fields:]{lang="en-NZ"}
-
-    1.  [Package Name -- this is the name of the "package" that you want
-        the database to recognise your file as being. This only matters
-        if you actually want your file to be a real package (and be
-        content assistable by that name when Ctrl-Spacing in other
-        files). Otherwise, *scratch* is the name I use for a scratch
-        file for any old command.]{lang="en-NZ"}
+    Important fields:]
 
     2.  Location -- this is IMPORTANT. It MUST be the name of the file.
         In our case blah.pkb.
 
 Now your Schema Mapping properties will look like this:
 
-![](database_connectivity_html_5d9306d.png){width="553" height="529"}
+![](concepts/dbcon/database_connectivity_html_5d9306d.png)
 
 \
 
 In the bigger context, these details relate in the following way:
 
-![](database_connectivity_html_m31e0cce1.png){width="553" height="416"}
+![](concepts/dbcon/database_connectivity_html_m31e0cce1.png)
 
 \
 
@@ -156,7 +149,7 @@ In the bigger context, these details relate in the following way:
 
 \
 
-![](database_connectivity_html_3bf6a3d1.png){width="553" height="243"}
+![](concepts/dbcon/database_connectivity_html_3bf6a3d1.png)
 
 \
 
@@ -168,16 +161,16 @@ As you can see, the file blah.pkb is now in the system schema.
 
     1.  [Using the key press; place the cursor on the "SELECT \* FROM
         tab" line and press Ctrl-Alt-e. This should get the following
-        result:]{lang="en-NZ"}
+        result:]
 
-![](database_connectivity_html_3faf48e7.png){width="553" height="408"}
+![](concepts/dbcon/database_connectivity_html_3faf48e7.png)
 
 \
 
 2.  If this doesn't work, it is because your key presses don't work. You
     can always use the toolbar button:
 
-![](database_connectivity_html_6baa36f3.png){width="553" height="394"}
+![](concepts/dbcon/database_connectivity_html_6baa36f3.png)
 
 \
 
@@ -185,7 +178,7 @@ Hopefully this will work if the key press doesn't.
 
 3.  If this fails, you could try the right click method:
 
-![](database_connectivity_html_3f80bcb2.png){width="551" height="505"}
+![](concepts/dbcon/database_connectivity_html_3f80bcb2.png)
 
 \
 
