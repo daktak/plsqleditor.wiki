@@ -9,32 +9,22 @@ title: How to set up database connectivity using plsqleditor 0
 
 How to set up database connectivity using plsqleditor 0.3.15
 
-\
-
-1.  [First, let us assume you have a new project called DemoProject.\
-    It would look something like the following:]
-
-\
+1.  First, let us assume you have a new project called DemoProject.
+    It would look something like the following:
 
 ![](concepts/dbcon/database_connectivity_html_3d66decc.png)
 
-\
-
-\
-
-2.  [Set up the properties for the project.\
+2.  Set up the properties for the project.
     The database connectivity for the project is now in the project
-    properties.\
-    The schema mapping is here too.\
+    properties.
+    The schema mapping is here too.
     You are able to set the default database connectivity in the project
     preferences, however, in this demo I will show you the project
-    specific way of doing this.\
+    specific way of doing this.
     So, first select the properties, as the diagram below
-    indicates]
+    indicates
 
 ![](concepts/dbcon/database_connectivity_html_41f306d9.png)
-
-\
 
 3.  Next, select the Database Properties.
 
@@ -52,16 +42,14 @@ The Dba parameters are for auto completing from the database.
 
 Ensure that your URL is correct.
 
-\
-
 4.  Next, select the Schema Mapping
 
 ![](concepts/dbcon/database_connectivity_html_m4e66de3c.png)
 
-[You can delete the unknown schema for your new file (the schema will by
+You can delete the unknown schema for your new file (the schema will by
 default be the name of the directory in which your file is located. If
 no smart name can be detected, "unknown" will be the selected
-name.]
+name.
 
 We will create a new schema, because the package name has not been named
 the default way.
@@ -71,23 +59,17 @@ schemaname\_packagename.pkb, then the schema will be detected as the
 first part of the file name (prior to the underscore). Otherwise you
 will have to do it manually. This demo does it manually.
 
-\
-
-5.  [Now, add the schema by pressing the Add Schema Details
-    button:]
+5.  Now, add the schema by pressing the Add Schema Details
+    button:
 
 ![](concepts/dbcon/database_connectivity_html_m2dc6b98f.png)
-
-\
 
 This will cause the following dialog to pop up:
 
 ![](concepts/dbcon/database_connectivity_html_36fcb274.png)
 
-\
-
-6.  [Now you must populate the schema details (as populated above).\
-    Important fields:]
+6.  Now you must populate the schema details (as populated above).
+    Important fields:
 
     1.  The schema name MUST be a valid schema. For this demo, I have
         selected system, which is valid in every (or almost every?)
@@ -106,22 +88,16 @@ This will cause the schema mapping page to look like this:
 
 ![](concepts/dbcon/database_connectivity_html_195e8e11.png)
 
-\
-
 7.  Now add the package by pressing the Add Package Button as below:
 
 ![](concepts/dbcon/database_connectivity_html_m6b63d32b.png)
-
-\
 
 This will result in the following dialog box:
 
 ![](concepts/dbcon/database_connectivity_html_57635ee7.png)
 
-\
-
-8.  [Now populate the package details (as populated above)\
-    Important fields:]
+8.  Now populate the package details (as populated above)
+    Important fields:
 
     2.  Location -- this is IMPORTANT. It MUST be the name of the file.
         In our case blah.pkb.
@@ -130,13 +106,9 @@ Now your Schema Mapping properties will look like this:
 
 ![](concepts/dbcon/database_connectivity_html_5d9306d.png)
 
-\
-
 In the bigger context, these details relate in the following way:
 
 ![](concepts/dbcon/database_connectivity_html_m31e0cce1.png)
-
-\
 
 9.  Now press OK on the Properties, and you are back in the main
     workspace.
@@ -147,15 +119,9 @@ In the bigger context, these details relate in the following way:
 11. When you open it, it should be in the "system" schema. You can check
     this by pressing the debug button (seen below).
 
-\
-
 ![](concepts/dbcon/database_connectivity_html_3bf6a3d1.png)
 
-\
-
 As you can see, the file blah.pkb is now in the system schema.
-
-\
 
 12. Now to execute the query/update. There are three techniques:
 
@@ -165,21 +131,15 @@ As you can see, the file blah.pkb is now in the system schema.
 
 ![](concepts/dbcon/database_connectivity_html_3faf48e7.png)
 
-\
-
 2.  If this doesn't work, it is because your key presses don't work. You
     can always use the toolbar button:
 
 ![](concepts/dbcon/database_connectivity_html_6baa36f3.png)
-
-\
 
 Hopefully this will work if the key press doesn't.
 
 3.  If this fails, you could try the right click method:
 
 ![](concepts/dbcon/database_connectivity_html_3f80bcb2.png)
-
-\
 
 Good luck, and happy db executing...
