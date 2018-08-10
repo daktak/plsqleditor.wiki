@@ -7,7 +7,7 @@ This section outlines the sections that help is provided on in Toby's PL/SQL Edi
 *   The schema browser, and what it provides a view of
 *   Todo lists
 
-A good starting point might be [the how to use guide](concepts/doc/how_to_use.html) .**Getting Started** This section shows you how to create a new file, a few PLSQL basics and how you should best structure your schema file separation for the editor. You could start with [creating a new file](gettingstarted/new_file.html).**Reference** This section is a reference for the preferences, outline, available views, the schema mapping configuration and so on. Start with the [preferences](reference/preferences.html).**Samples** Is a placeholder for future detail.**Tasks** Covers the functionality you can configure into the PLSQL Editor that requires third party applications.  
+A good starting point might be [the how to use guide](concepts/doc/how_to_use.md) .**Getting Started** This section shows you how to create a new file, a few PLSQL basics and how you should best structure your schema file separation for the editor. You could start with [creating a new file](gettingstarted/new_file.html).**Reference** This section is a reference for the preferences, outline, available views, the schema mapping configuration and so on. Start with the [preferences](reference/preferences.html).**Samples** Is a placeholder for future detail.**Tasks** Covers the functionality you can configure into the PLSQL Editor that requires third party applications.  
 
 Currently this includes:  
 
