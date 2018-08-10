@@ -16,14 +16,20 @@ Auto completion has been coded to auto complete the following types of
 structures:
 
 -   built in functions of plsql such as upper, lower, substr etc
--   schemas that are identified by the [schema mapping](schema_mapping.md)
--   schemas that are detected by the [connection to the database](db_connectivity.md)
--   packages that are detected by the [schema mapping](schema_mapping.md)
--   packages that are detected by the [connection to the database](db_connectivity.md)
+-   schemas that are identified by the [schema
+    mapping](../reference/schema_mapping.md)
+-   schemas that are detected by the [connection to the
+    database](db_connectivity.md)
+-   packages that are detected by the [schema
+    mapping](../reference/schema_mapping.md)
+-   packages that are detected by the [connection to the
+    database](db_connectivity.md)
 -   procedures and functions that are detected in files identified in
-    the [schema mapping](schema_mapping.md)
--   procedures and functions that are detected by the [connection to the database](db_connectivity.md)
--   tables and columns that are detected by the [connection to the database](db_connectivity.md)
+    the [schema mapping](../reference/schema_mapping.md)
+-   procedures and functions that are detected by the [connection to the
+    database](db_connectivity.md)
+-   tables and columns that are detected by the [connection to the
+    database](db_connectivity.md)
 -   constants, local variables, procedure names (for end proc\_name) etc
     that are in the local file being edited
 
