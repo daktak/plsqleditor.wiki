@@ -1,7 +1,3 @@
----
-title: Auto navigation
----
-
 Auto Navigation
 ===============
 

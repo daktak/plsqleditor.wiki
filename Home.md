@@ -1,7 +1,3 @@
----
-title: 'PLSQL Editor Help - Table of Contents'
----
-
 Table of Contents
 =================
 

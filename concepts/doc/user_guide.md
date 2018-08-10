@@ -1,28 +1,20 @@
----
-CHANGED: '20060112;15193460'
-CHANGEDBY: Toby Zines
-CREATED: '20051217;10082593'
-GENERATOR: 'OpenOffice.org 1.1.4 (Win32)'
-title: 'Toby\''s PL/SQL Editor User Guide'
----
-
 How to Use Toby\'s PL/SQL Editor.
 
 This page is still under construction. Please be patient and hopefully
 it will eventually become a more useful aid.
 
 -   **An example of a package body file** This example of a [package
-    body file](tmp_fake.pkb) is not complete, but it should give you an
+    body file](concpets/doc/tmp_fake.pkb) is not complete, but it should give you an
     idea of how to write a package body file that has the correct
     outline and parsing etc.
 -   **An example of a package body file to be wrapped** This example of
-    a [package body file to be wrapped](tmp_fakewrapped.pkb) should give
+    a [package body file to be wrapped](concepts/doc/tmp_fakewrapped.pkb) should give
     you an idea of how to write a package body file that requires the
     comment to occur before the package name and will still have the
     correct outline and parsing etc.
 
 -   **An example of a pkg file (that contains both header and body in
-    one)** can be seen [here](tmp_fakepkg.pkg).
+    one)** can be seen [here](concepts/doc/tmp_fakepkg.pkg).
 
 -   **Directory structure for you pl sql code.** The best thing you can
     do is have your schemas in separate directories - one directory per
@@ -79,7 +71,7 @@ it will eventually become a more useful aid.
         same too. By setting the password for a schema, you allow
         yourself to upload code for that schema.\
         If this description is too brief, try a [visually guided
-        walkthrough](dbcon/database_connectivity). **HOWEVER, NEW
+        walkthrough](database_connectivity). **HOWEVER, NEW
         FEATURE!** As of 0.4.0 you can right click in the editor of the
         open file you wish to set to a new schema and select the
         \<Change Schema for Package\> item from the popup menu. This
@@ -104,7 +96,7 @@ it will eventually become a more useful aid.
     2.  **Loading a file to the database** The editor allows you to load
         the package body or header that is currently open to the
         database. In the main preferences page (seen
-        [here](images/main_preferences.png)) you can choose whether the
+        [here](concepts/doc/images/main_preferences.png)) you can choose whether the
         load to database action should ask you to save a dirty file
         before continuing. There are three options
 
@@ -122,11 +114,11 @@ it will eventually become a more useful aid.
         schema in which you are working. In order to see (turn on) any
         dbms output you must open a file that refers to that schema (and
         you can check this by pressing the "Display Debug Information"
-        button (![](images/target.gif){width="16" height="16"}). Then
+        button (![](concepts/doc/images/target.gif){width="16" height="16"}). Then
         you must open the DbmsOutput view (in Show View). Once this is
         open you must press the button to turn it on (seen in this
-        [image](images/dbms_output_turn_on.png)) and respond yes to the
-        [dialog](images/turn_on_dbms_msg.png) asking you if you want to
+        [image](concepts/doc/images/dbms_output_turn_on.png)) and respond yes to the
+        [dialog](concepts/doc/images/turn_on_dbms_msg.png) asking you if you want to
         turn on that dbms output. This can be used a a double check to
         ensure you are turning on dbms output for the right schema.
         Turning it off simply uses the other button on the view.
@@ -177,7 +169,7 @@ it will eventually become a more useful aid.
 
     7.  **Generating Headers for package bodies** The editor allows you
         to generate headers for package body files. In the main
-        preferences page (seen [here](images/main_preferences.png)) you
+        preferences page (seen [here](concepts/doc/images/main_preferences.png)) you
         can choose whether the header generation action should ask you
         to save a dirty file before continuing. There are three options
 
@@ -212,7 +204,7 @@ it will eventually become a more useful aid.
         complete functions with the standard Ctrl-Space content assist.
         The format that these come out in depends on the settings you
         select from the Formatting Preferences (seen
-        [here](images/formatting_preferences.png)).
+        [here](concepts/doc/images/formatting_preferences.png)).
 
         -   The \"Put Semi colon after proc/func calls\" allows the
             content assist to generate the semi colon after completion.
@@ -245,7 +237,7 @@ order to do this, you must already have downloaded pldoc from somewhere.
 A possible site is <http://pldoc.sourceforge.net/>
 
 Once you have downloaded the pldoc tool, you can configure it using the
-Pldoc Preferences [page](images/pldoc_prefs_bare.png), located under the
+Pldoc Preferences [page](concepts/doc/images/pldoc_prefs_bare.png), located under the
 PL/SQL Preferences section of the Eclipse Preferences.
 
 Most of the fields to enter are fairly obvious.
@@ -308,23 +300,23 @@ you may have to remove that for the process to work.
 
     This list of filters is specified on the Database Connectivity Setup
     page of the Preferences. An image of the default configuration is
-    supplied [here](images/filter_properties.png).
+    supplied [here](concepts/doc/images/filter_properties.png).
 
     1.  **Viewing Grants** To View grants on a particular Package (only
         packages at the moment) you can right click on a package and
         select Show Grants from the drop down menu. An example of this
-        can be seen in the following [image](images/show_grants.png).
+        can be seen in the following [image](concepts/doc/images/show_grants.png).
 
     2.  **Loading Code into an editor from the database** To load code
         from the database (that was not originally in your editor) for a
         particular Package (only packages at the moment) you can right
         click on a package and select Open Package from the drop down
         menu. An example of this can be seen in the following
-        [image](images/open_package.png)
+        [image](concepts/doc/images/open_package.png)
 
     3.  **Navigating to a file** You can navigate to a file from the
         schema browser view. To do this you must right click on a
         function, procedure or field inside a package and choose the
         \"Go to File\" action from the drop down menu. An example of
         this can be seen in the following
-        [image](images/go_to_file.png).
+        [image](concepts/doc/images/go_to_file.png).

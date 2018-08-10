@@ -1,12 +1,3 @@
----
-AUTHOR: Toby Zines
-CHANGED: '20050906;18342456'
-CHANGEDBY: Toby Zines
-CREATED: '20050906;9170000'
-GENERATOR: 'OpenOffice.org 1.1.4 (Win32)'
-title: How to set up database connectivity using plsqleditor 0
----
-
 How to set up database connectivity using plsqleditor 0.3.15
 
 1.  First, let us assume you have a new project called DemoProject.

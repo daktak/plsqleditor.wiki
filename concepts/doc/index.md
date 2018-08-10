@@ -1,49 +1,41 @@
----
-CHANGED: '20051001;14273449'
-CHANGEDBY: Toby Zines
-CREATED: '20050817;11051767'
-GENERATOR: 'OpenOffice.org 1.1.4 (Win32)'
-title: 'Index of Toby\''s PL/SQL Editor User Guide'
----
-
 ![Toby\'s PL/SQL Editor Home
-Page](images/plsqleditor_logo.png){width="1040" height="226"}
+Page](concepts/doc/images/plsqleditor_logo.png)
 
 Hi, welcome to Toby\'s PL/SQL Editor Home Page.\
 This contains information concerning Toby\'s PL/SQL Editor, including
 information such as:
 
--   [What the PL/SQL editor is all about](#01)
+-   What the PL/SQL editor is all about
 
--   [Where you can download it](#02)
+-   Where you can download it
 
--   [A User Guide](#03)
+-   A User Guide
 
--   [A list of upcoming features](#04).
+-   A list of upcoming features
 
--   [Documentation of known bugs and workarounds](#05).
+-   Documentation of known bugs and workarounds
 
 -   Details about the developers. (Eventually)
 
-[]{#01}**What is the PL/SQL Editor?**\
+**What is the PL/SQL Editor?**
 The PL/SQL editor is a plugin for the eclipse integrated development
 environment that allows you to more easily develop and test PL/SQL code.
 
-[]{#02}**Download**\
+**Download**
 You can download the plugin at
-[sourceforge](http://sourceforge.net/projects/plsqleditor). The change
-log for the editor can be seen [here](release_notes.txt).\
+[github](https://github.com/daktak/plsqleditor/releases). The change
+log for the editor can be seen [here](concepts/doc/release_notes.txt).
 If you want, you can also use the Eclipse Update capability by setting
 the update site to point to http://plsqleditor.sourceforge.net/updates.
 
-[]{#03}**User Guide**\
+**User Guide**
 Here is a basic [user guide](user_guide) (still being developed -
 last updated 21 February 2006).
 
-[]{#04}**FAQ**\
+**FAQ**
 Here is a basic [faq](faq) (still being developed).
 
-[]{#05}**Features**\
+**Features**
 The following is a list of features that this product either supports or
 will support (helpfully divided up into those two sections).
 

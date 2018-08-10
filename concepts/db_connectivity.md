@@ -1,7 +1,3 @@
----
-title: DB Connectivity
----
-
 Oracle Driver
 =============
 

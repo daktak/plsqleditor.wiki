@@ -1,21 +1,17 @@
----
-title: Main Topic
----
-
 How to Use Toby\'s PL/SQL Editor.
 
 -   **An example of a package body file** This example of a [package
-    body file](tmp_fake.pkb) is not complete, but it should give you an
+    body file](concepts/doc/tmp_fake.pkb) is not complete, but it should give you an
     idea of how to write a package body file that has the correct
     outline and parsing etc.
 -   **An example of a package body file to be wrapped** This example of
-    a [package body file to be wrapped](tmp_fakewrapped.pkb) should give
+    a [package body file to be wrapped](concepts/doc/tmp_fakewrapped.pkb) should give
     you an idea of how to write a package body file that requires the
     comment to occur before the package name and will still have the
     correct outline and parsing etc.
 
 -   **An example of a pkg file (that contains both header and body in
-    one)** can be seen [here](tmp_fakepkg.pkg).
+    one)** can be seen [here](concepts/doc/tmp_fakepkg.pkg).
 
 -   **Directory structure for you pl sql code.** The best thing you can
     do is have your schemas in separate directories - one directory per
@@ -115,11 +111,11 @@ How to Use Toby\'s PL/SQL Editor.
         schema in which you are working. In order to see (turn on) any
         dbms output you must open a file that refers to that schema (and
         you can check this by pressing the "Display Debug Information"
-        button (![](images/target.gif){width="16" height="16"}). Then
+        button (![](concepts/doc/images/target.gif)). Then
         you must open the DbmsOutput view (in Show View). Once this is
         open you must press the button to turn it on (seen in this
-        [image](images/dbms_output_turn_on.png)) and respond yes to the
-        [dialog](images/turn_on_dbms_msg.png) asking you if you want to
+        [image](concepts/doc/images/dbms_output_turn_on.png)) and respond yes to the
+        [dialog](concepts/doc/images/turn_on_dbms_msg.png) asking you if you want to
         turn on that dbms output. This can be used a a double check to
         ensure you are turning on dbms output for the right schema.
         Turning it off simply uses the other button on the view.
@@ -170,7 +166,7 @@ How to Use Toby\'s PL/SQL Editor.
 
     7.  **Generating Headers for package bodies** The editor allows you
         to generate headers for package body files. In the main
-        preferences page (seen [here](images/main_preferences.png)) you
+        preferences page (seen [here](concepts/doc/images/main_preferences.png)) you
         can choose whether the header generation action should ask you
         to save a dirty file before continuing. There are three options
 
@@ -205,7 +201,7 @@ How to Use Toby\'s PL/SQL Editor.
         complete functions with the standard Ctrl-Space content assist.
         The format that these come out in depends on the settings you
         select from the Formatting Preferences (seen
-        [here](images/formatting_preferences.png)).
+        [here](concepts/doc/images/formatting_preferences.png)).
 
         -   The \"Put Semi colon after proc/func calls\" allows the
             content assist to generate the semi colon after completion.
@@ -238,7 +234,7 @@ order to do this, you must already have downloaded pldoc from somewhere.
 A possible site is <http://pldoc.sourceforge.net/>
 
 Once you have downloaded the pldoc tool, you can configure it using the
-Pldoc Preferences [page](images/pldoc_prefs_bare.png), located under the
+Pldoc Preferences [page](concepts/doc/images/pldoc_prefs_bare.png), located under the
 PL/SQL Preferences section of the Eclipse Preferences.
 
 Most of the fields to enter are fairly obvious.

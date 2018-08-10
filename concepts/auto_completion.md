@@ -1,7 +1,3 @@
----
-title: Auto Completion
----
-
 This section covers the types of auto completion that you can manage in
 the Editor. There are two main types of auto completion -\
 

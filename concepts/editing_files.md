@@ -1,7 +1,3 @@
----
-title: Editing Files
----
-
 Capabilities
 ============
 

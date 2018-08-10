@@ -1,7 +1,3 @@
----
-title: 'Toby\''s PL/SQL Editor FAQ'
----
-
 Toby\'s PL/SQL Editor FAQ.
 
 If someone has asked a question that is likely to be asked again, you
@@ -41,6 +37,5 @@ Happy hunting.
     2.  For each schema, the schema name.
     3.  For one package in each schema, the package name.
 
-    \
     This should allow the \"F3\" functionality to work by updating the
     schema mappings.

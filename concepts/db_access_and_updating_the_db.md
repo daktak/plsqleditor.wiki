@@ -1,7 +1,3 @@
----
-title: DB Access and updating the DB
----
-
 Connecting to the DB
 ====================
 
